@@ -4,7 +4,12 @@ from pydantic import BaseModel, Field
 app = FastAPI()
 
 RULES = [
-    ("refunds", ["refund", "money back"])
+    ("refunds", ["refund", "money back"]),
+    ("cards", ["cards","lost card", "blocked card", "new card", "pin"]),
+    ("cash", ["cash", "cash machines", "taking out cash"]),
+    ("payments", ["payments", "paying in shops", "bills", "charges"]),
+    ("transfers", ["transfers", "sending money"]),
+    ("account", ["logging in", "personal details", "pin", "account"])
 ]
 
 class Ticket(BaseModel):
