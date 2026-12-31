@@ -5,11 +5,11 @@ app = FastAPI()
 
 RULES = [
     ("refunds", ["refund", "money back"]),
-    ("cards", ["cards","lost card", "blocked card", "new card", "pin"]),
+    ("cards", ["card","lost card", "blocked card", "new card"]),
     ("cash", ["cash", "cash machines", "taking out cash"]),
-    ("payments", ["payments", "paying in shops", "bills", "charges"]),
-    ("transfers", ["transfers", "sending money"]),
-    ("account", ["logging in", "personal details", "pin", "account"])
+    ("payments", ["payment", "paying in shops", "bills", "charges"]),
+    ("transfers", ["transfers", "sending money", "money"]),
+    ("account", ["logging in", "personal details", "account"])
 ]
 
 class Ticket(BaseModel):
